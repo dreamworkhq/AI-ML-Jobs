@@ -27,7 +27,8 @@
   "legend": "AI focus column: **AI-first** means building AI products or models is the job itself. **AI-focused** means AI/ML is explicitly central to the role.",
   "sources": [
     {
-      "aiRole": "true"
+      "aiRole": "true",
+      "aiKinds": "ai_first,ai_explicit"
     }
   ],
   "usOnly": false,
